@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神保町店シフト</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 博多の大衆うどん屋の活気。迷わず読める、元気で頼れる貼り紙。
+   IDEA: 昼はうどん、夜は居酒屋の「二毛作」。墨の暖簾の下に貼る、昼＝出汁の金色／夜＝赤提灯の赤で色分けした出勤表。
+   PICTURE: 暖簾の右にうどん丼と赤提灯の絵。本体は今週の出勤表そのもの。
+   COLOUR+TYPE: 墨 #1d1a17・出汁の金 #e3a42b・提灯の朱 #c8321f、白地。見出しは Dela Gothic One、本文は Zen Kaku Gothic New。
+   LAYOUT: 暖簾帯→タブ→週の表。スマホは縦1列、広い画面は7日を横に並べる。 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15120f);--card:light-dark(#ffffff,#1f1b17);--ink:light-dark(#1d1a17,#f2ece2);--mute:light-dark(#6e665c,#a69d8f);
+--line:light-dark(#e7e0d4,#342d26);--sumi:#1d1a17;--sumi-ink:#f7f1e6;--shu:light-dark(#c8321f,#ff6a4e);--dashi:#e3a42b;
+--hiru:light-dark(#fff2d2,#3b2d10);--hiru-ink:light-dark(#7a4f00,#ffd27a);--yoru:light-dark(#fde5df,#3d1a14);--yoru-ink:light-dark(#9c2414,#ff9a85);
+--ai:var(--sumi);--ai-ink:var(--sumi-ink);--k:light-dark(#9c2414,#ff9a85);--h:light-dark(#2d4f9e,#9db6ff);--d:light-dark(#0f7a6c,#5fd6c3);
+--me:light-dark(#1d1a17,#f2ece2);--soft:light-dark(#f5f1ea,#29231d);--cl:light-dark(#efece7,#2a2622);--cl-ink:light-dark(#6e665c,#a69d8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--dashi);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,16px)}
+.mute{color:var(--mute)}.small{font-size:13px}
+.disp{font-family:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;font-weight:400}
+.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-weight:700}
+.btn.pri{background:var(--sumi);color:var(--sumi-ink);border-color:var(--sumi)}.btn.red{color:var(--shu)}
+:root[data-theme=dark] .btn.pri{background:var(--dashi);color:#1d1a17;border-color:var(--dashi)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.pri{background:var(--dashi);color:#1d1a17;border-color:var(--dashi)}}
+.btn:disabled{opacity:.5;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.noren{background:var(--sumi);color:var(--sumi-ink);position:relative;padding:20px 0 34px;overflow:hidden}
+.noren::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 4px),var(--bg) calc(25% - 4px) 25%)}
+.noren .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;position:relative;z-index:1}
+.shop{font-size:13px;letter-spacing:.06em;color:#d9cdb8}
+.shop b{color:var(--dashi);font-weight:700}
+h1{margin:4px 0 6px;font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:.02em}
+.nimo{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;font-weight:700}
+.nimo span{padding:2px 10px;border-radius:999px}
+.nimo .h{background:var(--dashi);color:#1d1a17}.nimo .y{background:#c8321f;color:#fff}
+.right{display:flex;align-items:center;gap:16px;margin-left:auto}
+.art{width:clamp(96px,14vw,150px);height:auto;flex:none}
+.who{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.who b{font-size:16px}
+.who button,.who select{min-height:40px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:inherit}
+.who select option{color:#1d1a17}
+@media(max-width:600px){.art{width:84px}.right{gap:8px}}
+nav.tabs{display:flex;gap:6px;overflow-x:auto;padding:14px 0 6px}
+nav.tabs a{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;border:1.5px solid var(--line);background:var(--card)}
+nav.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.badge{background:var(--shu);color:#fff;border-radius:999px;font-size:12px;padding:0 7px;line-height:20px}
+.status{margin:10px 0;padding:12px 16px;border-radius:12px;background:var(--soft);border-left:4px solid var(--dashi)}
+.status:empty{display:none}
+</style>
+<header class="noren">
+  <div class="wrap">
+    <div><div class="shop"><b>博多うどん</b> ウエスト 神保町店</div><h1 class="disp">シフト表</h1>
+      <div class="nimo"><span class="h">昼 うどん</span><span class="y">夜 居酒屋</span></div></div>
+    <div class="right">
+      <label class="who" for="me">自分の名前 <select id="me"><option value="">選ばない</option></select></label>
+      <svg class="art" viewBox="0 0 160 120" aria-hidden="true">
+        <defs><radialGradient id="lg" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#ff7a5c"/><stop offset=".6" stop-color="#d63a24"/><stop offset="1" stop-color="#8f1d10"/></radialGradient>
+        <linearGradient id="bw" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f4efe6"/><stop offset="1" stop-color="#c9bfae"/></linearGradient></defs>
+        <g class="steam" fill="none" stroke="#f7f1e6" stroke-width="3" stroke-linecap="round" opacity=".55">
+          <path d="M42 46c-6-8 6-12 0-20"/><path d="M56 44c-6-8 6-12 0-20"/><path d="M70 46c-6-8 6-12 0-20"/></g>
+        <ellipse cx="56" cy="100" rx="44" ry="6" fill="#000" opacity=".35"/>
+        <path d="M10 62h92c0 22-20 38-46 38S10 84 10 62z" fill="url(#bw)"/>
+        <path d="M14 70h84" stroke="#c8321f" stroke-width="3"/>
+        <ellipse cx="56" cy="62" rx="46" ry="9" fill="#e3a42b"/>
+        <ellipse cx="56" cy="61" rx="40" ry="6" fill="#f2c76a"/>
+        <g stroke="#fffaf0" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M26 61q10-4 20 0t20 0t20 0"/><path d="M30 63q10-3 18 0t18 0t18 0"/></g>
+        <circle cx="70" cy="58" r="6" fill="#fffaf0"/><circle cx="70" cy="58" r="2.6" fill="#f08aa0"/>
+        <line x1="128" y1="0" x2="128" y2="20" stroke="#5a4a3a" stroke-width="2"/>
+        <rect x="116" y="18" width="24" height="6" rx="1.5" fill="#1d1a17" stroke="#5a4a3a"/>
+        <ellipse cx="128" cy="54" rx="22" ry="31" fill="url(#lg)"/>
+        <g stroke="#7a170c" stroke-width="1" opacity=".6" fill="none"><path d="M107 44h42"/><path d="M106 54h44"/><path d="M107 64h42"/></g>
+        <rect x="116" y="83" width="24" height="7" rx="1.5" fill="#1d1a17" stroke="#5a4a3a"/>
+        <text x="128" y="60" text-anchor="middle" font-size="17" font-weight="900" fill="#fff6e6" font-family="Zen Kaku Gothic New,sans-serif">酒</text>
+      </svg>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+
+  
+</div>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 14px}
+.bar h2{margin:0 auto 0 0;font-size:clamp(22px,3.2vw,30px);line-height:1.2}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{min-height:44px;padding:6px 14px;border:0;background:transparent;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;padding-bottom:24px}
+.day{background:var(--card);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.day.today{border-color:var(--shu);box-shadow:0 0 0 2px var(--shu)}
+.dh{display:flex;align-items:baseline;gap:8px;padding:10px 14px 8px;background:var(--soft)}
+.dh b{font-size:24px;line-height:1}.dh .wd{font-weight:700}.dh .sun{color:var(--shu)}.dh .sat{color:var(--h)}
+.tag{font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--card);white-space:nowrap}
+.tag.now{background:var(--shu);color:#fff}.tag.off{background:var(--cl-ink);color:var(--bg)}.tag.wanted{background:transparent;color:var(--shu);border:1px solid var(--shu)}
+.part{font-size:12px;font-weight:700;margin:0;padding:4px 14px;display:flex;justify-content:space-between}
+.part.h{background:var(--hiru);color:var(--hiru-ink)}.part.y{background:var(--yoru);color:var(--yoru-ink)}
+.rows{padding:4px 8px 8px}
+.row{display:grid;grid-template-columns:7.2em 1fr auto;align-items:center;gap:8px;padding:5px 6px;border-radius:8px}
+.row .t{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700;font-size:15px}
+.row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row.me{background:var(--me);color:var(--bg)}.row.me .r{color:var(--bg)}
+.r{font-size:12px;font-weight:700;border-radius:5px;padding:0 6px;border:1px solid currentColor;white-space:nowrap}
+.r.k{color:var(--k)}.r.h{color:var(--h)}.r.d{color:var(--d)}
+.empty{color:var(--mute);font-size:14px;padding:6px 14px}
+.day.closed{background:repeating-linear-gradient(135deg,var(--cl) 0 10px,var(--card) 10px 20px)}
+.day.closed .dh{background:transparent}.day.closed .empty{color:var(--cl-ink);font-weight:700;padding:18px 14px 22px}
+.scroll{overflow-x:auto;padding-bottom:24px}
+table.grid{border-collapse:separate;border-spacing:0;width:100%;min-width:620px;background:var(--card);border:1.5px solid var(--line);border-radius:12px;font-size:14px}
+.grid th,.grid td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
+.grid th:first-child,.grid td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}
+.grid thead th{font-size:13px;background:var(--soft)}.grid thead th:first-child{background:var(--soft)}
+.grid th:first-child,.grid td:first-child{width:10em;max-width:10em;overflow:hidden;text-overflow:ellipsis}
+.grid thead th.today{color:var(--shu);box-shadow:inset 0 -3px 0 var(--shu)}.grid thead th.sun{color:var(--shu)}.grid thead th.sat{color:var(--h)}
+.grid td.c{font-variant-numeric:tabular-nums;font-weight:700}
+.grid td.c.h{background:var(--hiru);color:var(--hiru-ink)}.grid td.c.y{background:var(--yoru);color:var(--yoru-ink)}
+.grid td.c.hy{background:linear-gradient(180deg,var(--hiru) 50%,var(--yoru) 50%);color:var(--ink)}
+.grid td.off{color:light-dark(#b3aa9c,#5e564c);font-size:13px}
+.grid td.na{color:var(--mute)}
+.grid td.closed,.grid th.closed{background:repeating-linear-gradient(135deg,var(--cl) 0 8px,var(--card) 8px 16px);color:var(--cl-ink);font-weight:700;font-size:13px}
+.grid tr.me td:first-child{background:var(--me);color:var(--bg);font-weight:700}
+.grid tr.me td{border-bottom:2px solid var(--me);border-top:2px solid var(--me)}
+.grid tfoot td{font-size:12px;color:var(--mute);background:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 8px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid var(--line);font-style:normal;font-size:10px;line-height:14px;text-align:center}
+.sw.h{background:var(--hiru)}.sw.y{background:var(--yoru)}.sw.off{background:var(--card);color:light-dark(#b3aa9c,#5e564c);font-weight:700}
+.sw.closed{background:repeating-linear-gradient(135deg,var(--cl) 0 3px,var(--card) 3px 6px)}.sw.me{background:var(--me)}
+@media(max-width:600px){.grid th,.grid td{padding:7px 5px}.grid th:first-child,.grid td:first-child{width:6.5em;max-width:6.5em;font-size:13px}}
+</style>
+<main class="wrap">
+<section id="v-week">
+  <div class="bar">
+    <h2 id="wtitle" class="disp">今週</h2>
+    <button class="btn" id="wprev" aria-label="前の週">← 前の週</button>
+    <button class="btn" id="wtoday">今週</button>
+    <button class="btn" id="wnext" aria-label="次の週">次の週 →</button>
+    <span class="seg" role="group" aria-label="表示の切り替え"><button id="mcards" aria-pressed="true">日ごと</button><button id="mtable" aria-pressed="false">一覧表</button></span>
+  </div>
+  <div id="wbody"></div>
+</section>
+</main>
+<style>.panel{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px}.foot{padding:8px 0 40px;font-size:13px;color:var(--mute)}.foot p{margin:4px 0}</style>
+<footer class="wrap foot"><p id="upd"></p><p>休み希望やシフト交換は、店長に連絡してください。</p></footer>
+<script>window.SHIFT_DATA={"updated":"2026-12-10T01:00:00.000Z","staff":["村山久美子","渡利武史","博田穂花","筑地龍之介","鳥巣ゆら","石井煌生","小林啓太","宮野陽","鈴木杏奈","ス ミャッ ノー ウー","平林茉乃葉","東谷安納","津田まりあ","井堀斗馬","片ノ坂芙希乃","原口夫城","長原康弘","鈴木優真","越川優花","斎藤英二郎","佐戸谷征史"],"shifts":{"2026-12-01":{"date":"2026-12-01","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"18:00","e":"22:00"},{"n":"東谷安納","s":"18:00","e":"23:00"},{"n":"筑地龍之介","s":"20:00","e":"23:00"}]},"2026-12-02":{"date":"2026-12-02","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"鳥巣ゆら","s":"16:30","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"長原康弘","s":"17:30","e":"23:00"},{"n":"鈴木優真","s":"19:00","e":"23:00"}]},"2026-12-03":{"date":"2026-12-03","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"平林茉乃葉","s":"16:00","e":"22:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"},{"n":"長原康弘","s":"17:30","e":"23:00"}]},"2026-12-04":{"date":"2026-12-04","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-05":{"date":"2026-12-05","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"21:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"鈴木優真","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"19:00","e":"23:00"}]},"2026-12-06":{"date":"2026-12-06","closed":true,"note":"","entries":[]},"2026-12-07":{"date":"2026-12-07","closed":false,"note":"","entries":[{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"鈴木杏奈","s":"12:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"鳥巣ゆら","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"宮野陽","s":"17:20","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-08":{"date":"2026-12-08","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"},{"n":"鳥巣ゆら","s":"18:00","e":"22:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2026-12-09":{"date":"2026-12-09","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"越川優花","s":"16:30","e":"23:00","x":"初"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"長原康弘","s":"17:30","e":"23:00"},{"n":"鈴木杏奈","s":"18:00","e":"23:00"}]},"2026-12-10":{"date":"2026-12-10","closed":false,"note":"","entries":[{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"平林茉乃葉","s":"16:00","e":"22:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"}]},"2026-12-11":{"date":"2026-12-11","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-12":{"date":"2026-12-12","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"15:00"},{"n":"越川優花","s":"10:00","e":"16:00"},{"n":"鈴木杏奈","s":"11:45","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"}]},"2026-12-13":{"date":"2026-12-13","closed":true,"note":"","entries":[]},"2026-12-14":{"date":"2026-12-14","closed":false,"note":"","entries":[{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"鈴木杏奈","s":"12:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"鳥巣ゆら","s":"16:30","e":"21:30"},{"n":"越川優花","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-15":{"date":"2026-12-15","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"},{"n":"鳥巣ゆら","s":"18:00","e":"22:00"},{"n":"東谷安納","s":"18:00","e":"23:00"},{"n":"越川優花","s":"18:30","e":"23:00"}]},"2026-12-16":{"date":"2026-12-16","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"長原康弘","s":"17:30","e":"23:00"}]},"2026-12-17":{"date":"2026-12-17","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"鈴木杏奈","s":"12:30","e":"17:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"越川優花","s":"16:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"},{"n":"長原康弘","s":"17:30","e":"23:00"}]},"2026-12-18":{"date":"2026-12-18","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"鈴木杏奈","s":"10:00","e":"14:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-19":{"date":"2026-12-19","closed":false,"note":"シフト大募集","entries":[{"n":"鈴木杏奈","s":"11:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"16:00","e":"22:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"}]},"2026-12-20":{"date":"2026-12-20","closed":true,"note":"","entries":[]},"2026-12-21":{"date":"2026-12-21","closed":false,"note":"シフト大募集","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"鈴木杏奈","s":"12:30","e":"16:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-22":{"date":"2026-12-22","closed":false,"note":"シフト大募集","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"鳥巣ゆら","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"小林啓太","s":"17:30","e":"23:00"},{"n":"鳥巣ゆら","s":"18:00","e":"23:00"},{"n":"東谷安納","s":"18:00","e":"23:00"},{"n":"越川優花","s":"18:30","e":"23:00"}]},"2026-12-23":{"date":"2026-12-23","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2026-12-24":{"date":"2026-12-24","closed":false,"note":"シフト大募集","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"鈴木杏奈","s":"12:30","e":"17:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-25":{"date":"2026-12-25","closed":false,"note":"シフト大募集","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"長原康弘","s":"17:30","e":"23:00"}]},"2026-12-26":{"date":"2026-12-26","closed":false,"note":"シフト大募集","entries":[{"n":"鈴木杏奈","s":"11:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"16:00","e":"22:00"},{"n":"越川優花","s":"16:30","e":"23:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2026-12-27":{"date":"2026-12-27","closed":true,"note":"","entries":[]},"2026-12-28":{"date":"2026-12-28","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"鳥巣ゆら","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2026-12-29":{"date":"2026-12-29","closed":false,"note":"シフト大募集","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"鳥巣ゆら","s":"10:00","e":"14:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"越川優花","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"18:00","e":"23:00"}]},"2026-12-30":{"date":"2026-12-30","closed":false,"note":"","entries":[{"n":"佐戸谷征史","s":"07:00","e":"15:00"},{"n":"斎藤英二郎","s":"07:00","e":"15:00"},{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"鳥巣ゆら","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"10:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"越川優花","s":"17:00","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"}]},"2026-12-31":{"date":"2026-12-31","closed":true,"note":"","entries":[]},"2027-01-01":{"date":"2027-01-01","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-02":{"date":"2027-01-02","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"09:00","e":"16:00"},{"n":"鈴木杏奈","s":"11:00","e":"17:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2027-01-03":{"date":"2027-01-03","closed":true,"note":"","entries":[]},"2027-01-04":{"date":"2027-01-04","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"鈴木杏奈","s":"12:30","e":"16:00","x":"試"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-05":{"date":"2027-01-05","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2027-01-06":{"date":"2027-01-06","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"}]},"2027-01-07":{"date":"2027-01-07","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"鈴木杏奈","s":"12:30","e":"17:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"}]},"2027-01-08":{"date":"2027-01-08","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"鈴木杏奈","s":"10:00","e":"14:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"鈴木杏奈","s":"16:30","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-09":{"date":"2027-01-09","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2027-01-10":{"date":"2027-01-10","closed":true,"note":"","entries":[]},"2027-01-11":{"date":"2027-01-11","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-12":{"date":"2027-01-12","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2027-01-13":{"date":"2027-01-13","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"}]},"2027-01-14":{"date":"2027-01-14","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"}]},"2027-01-15":{"date":"2027-01-15","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-16":{"date":"2027-01-16","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2027-01-17":{"date":"2027-01-17","closed":true,"note":"","entries":[]},"2027-01-18":{"date":"2027-01-18","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-19":{"date":"2027-01-19","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2027-01-20":{"date":"2027-01-20","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"}]},"2027-01-21":{"date":"2027-01-21","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"}]},"2027-01-22":{"date":"2027-01-22","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-23":{"date":"2027-01-23","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2027-01-24":{"date":"2027-01-24","closed":true,"note":"","entries":[]},"2027-01-25":{"date":"2027-01-25","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-26":{"date":"2027-01-26","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"18:00","e":"23:00"}]},"2027-01-27":{"date":"2027-01-27","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"小林啓太","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"},{"n":"鳥巣ゆら","s":"17:00","e":"22:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"}]},"2027-01-28":{"date":"2027-01-28","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"東谷安納","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"},{"n":"小林啓太","s":"17:30","e":"23:00"}]},"2027-01-29":{"date":"2027-01-29","closed":false,"note":"","entries":[{"n":"村山久美子","s":"09:00","e":"15:00"},{"n":"渡利武史","s":"10:00","e":"15:00"},{"n":"ス ミャッ ノー ウー","s":"16:00","e":"21:00"},{"n":"東谷安納","s":"16:30","e":"23:00"},{"n":"筑地龍之介","s":"17:00","e":"23:00"},{"n":"津田まりあ","s":"17:00","e":"23:00"},{"n":"平林茉乃葉","s":"17:00","e":"22:00"},{"n":"片ノ坂芙希乃","s":"17:00","e":"23:00"},{"n":"井堀斗馬","s":"17:30","e":"23:00"}]},"2027-01-30":{"date":"2027-01-30","closed":false,"note":"","entries":[{"n":"博田穂花","s":"09:00","e":"16:00"},{"n":"片ノ坂芙希乃","s":"09:00","e":"16:00"},{"n":"石井煌生","s":"16:00","e":"20:00"},{"n":"津田まりあ","s":"16:30","e":"23:00"},{"n":"宮野陽","s":"17:00","e":"23:00"},{"n":"小林啓太","s":"17:00","e":"23:00"},{"n":"長原康弘","s":"17:00","e":"23:00"}]},"2027-01-31":{"date":"2027-01-31","closed":true,"note":"","entries":[]}}};</script>
+<script>
+/* 週の表示（Claudeのアプリとホームページで共通） */
+const WK = (() => {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const WD = '日月火水木金土';
+  const dparse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const tShort = t => t.endsWith(':00') ? String(+t.slice(0, 2)) : String(+t.slice(0, 2)) + ':' + t.slice(3);
+  const ROLE = { 'キ': ['k', 'キッチン'], 'ホ': ['h', 'ホール'], 'ド': ['d', 'ドリンク'] };
+  const roleChip = r => r && ROLE[r] ? `<span class="r ${ROLE[r][0]}">${ROLE[r][1]}</span>` : '';
+  const band = e => e.s >= '15:00' ? 'y' : e.e > '17:00' ? 'hy' : 'h';
+  const order = (ds, shifts, staff) => { const n = [...staff]; for (const d of ds) for (const e of (shifts[d]?.entries || [])) if (!n.includes(e.n)) n.push(e.n); return n; };
+  function cards(ds, shifts, staff, me, today) {
+    const ord = order(ds, shifts, staff);
+    return '<div class="days">' + ds.map(d => {
+      const x = shifts[d], dd = dparse(d), w = dd.getDay();
+      const head = `<div class="dh"><b class="disp">${dd.getMonth() + 1}/${dd.getDate()}</b><span class="wd ${w === 0 ? 'sun' : w === 6 ? 'sat' : ''}">${WD[w]}</span>${d === today ? '<span class="tag now">今日</span>' : ''}${x && x.closed ? '<span class="tag off">休業日</span>' : ''}${x && x.note ? `<span class="tag wanted">${esc(x.note)}</span>` : ''}</div>`;
+      if (!x) return `<div class="day">${head}<div class="empty">未公開</div></div>`;
+      if (x.closed) return `<div class="day closed">${head}<div class="empty">お店の休業日です</div></div>`;
+      const es = (x.entries || []).slice().sort((a, b) => a.s.localeCompare(b.s) || ord.indexOf(a.n) - ord.indexOf(b.n));
+      const L = es.filter(e => e.s < '15:00'), N = es.filter(e => e.s >= '15:00');
+      const rows = a => '<div class="rows">' + (a.length ? a.map(e => `<div class="row${e.n === me ? ' me' : ''}"><span class="t">${esc(e.s)}–${esc(e.e)}</span><span class="n">${esc(e.n)}${e.x ? ` <span class="small">(${esc(e.x)})</span>` : ''}</span>${roleChip(e.r)}</div>`).join('') : '<div class="empty">なし</div>') + '</div>';
+      return `<div class="day${d === today ? ' today' : ''}">${head}<div class="part h"><span>昼　うどん</span><span>${L.length}人</span></div>${rows(L)}<div class="part y"><span>夜　居酒屋</span><span>${N.length}人</span></div>${rows(N)}</div>`;
+    }).join('') + '</div>';
+  }
+  function table(ds, shifts, staff, me, today) {
+    const names = order(ds, shifts, staff);
+    const head = ds.map(d => { const dd = dparse(d), x = shifts[d], w = dd.getDay();
+      const cls = [x && x.closed ? 'closed' : '', d === today ? 'today' : '', w === 0 ? 'sun' : w === 6 ? 'sat' : ''].filter(Boolean).join(' ');
+      return `<th class="${cls}">${dd.getMonth() + 1}/${dd.getDate()}<br>${WD[w]}${x && x.closed ? '<br><span class="small">休業日</span>' : ''}</th>`; }).join('');
+    const body = names.map(n => `<tr class="${n === me ? 'me' : ''}"><td>${esc(n)}</td>${ds.map(d => {
+      const x = shifts[d];
+      if (!x) return '<td class="na">–</td>';
+      if (x.closed) return '<td class="closed">休業日</td>';
+      const es = (x.entries || []).filter(e => e.n === n);
+      if (!es.length) return '<td class="off">休</td>';
+      const bs = new Set(es.map(band)); const cls = bs.size > 1 || bs.has('hy') ? 'hy' : [...bs][0];
+      return `<td class="c ${cls}">${es.map(e => `${esc(tShort(e.s))}-${esc(tShort(e.e))}${e.r ? `<span class="small"> ${esc(e.r)}</span>` : ''}`).join('<br>')}</td>`;
+    }).join('')}</tr>`).join('');
+    const foot = `<tr><td>出勤人数</td>${ds.map(d => { const x = shifts[d]; return `<td class="${x && x.closed ? 'closed' : ''}">${x && !x.closed ? new Set((x.entries || []).map(e => e.n)).size + '人' : ''}</td>`; }).join('')}</tr>`;
+    return `<div class="legend small"><span><i class="sw h"></i>昼（うどん）</span><span><i class="sw y"></i>夜（居酒屋）</span><span><i class="sw off">休</i>休み</span><span><i class="sw closed"></i>お店の休業日</span><span><i class="sw me"></i>自分</span></div>
+      <div class="scroll"><table class="grid"><thead><tr><th>名前</th>${head}</tr></thead><tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>`;
+  }
+  return { cards, table };
+})();
+
+{
+const D = window.SHIFT_DATA || { staff: [], shifts: {}, updated: '' };
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pad = n => String(n).padStart(2, '0');
+const dstr = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const dparse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const addD = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const WD = '日月火水木金土';
+const md = s => { const d = dparse(s); return (d.getMonth() + 1) + '/' + d.getDate() + '（' + WD[d.getDay()] + '）'; };
+const tShort = t => t.endsWith(':00') ? String(+t.slice(0, 2)) : String(+t.slice(0, 2)) + ':' + t.slice(3);
+const ROLE = { 'キ': ['k', 'キッチン'], 'ホ': ['h', 'ホール'], 'ド': ['d', 'ドリンク'] };
+const roleChip = r => r && ROLE[r] ? `<span class="r ${ROLE[r][0]}">${ROLE[r][1]}</span>` : '';
+const today = dstr(new Date());
+const monday = d => { const x = new Date(d); x.setDate(x.getDate() - (x.getDay() + 6) % 7); x.setHours(0, 0, 0, 0); return x; };
+const S = { week: monday(new Date()), mode: innerWidth > 900 ? 'table' : 'cards', me: '' };
+try { S.mode = localStorage.getItem('shift-mode') || S.mode; S.me = localStorage.getItem('shift-me') || ''; } catch (e) { }
+const shifts = D.shifts || {};
+function cards(ds) { return WK.cards(ds, shifts, D.staff || [], S.me, today); }
+function table(ds) { return WK.table(ds, shifts, D.staff || [], S.me, today); }
+function render() {
+  const ds = [...Array(7)].map((_, i) => dstr(addD(S.week, i)));
+  $('wtitle').textContent = `${md(ds[0])} 〜 ${md(ds[6])}`;
+  $('mcards').setAttribute('aria-pressed', S.mode === 'cards'); $('mtable').setAttribute('aria-pressed', S.mode === 'table');
+  $('wbody').innerHTML = ds.some(d => shifts[d]) ? (S.mode === 'table' ? table(ds) : cards(ds)) : '<div class="panel"><p>この週のシフトはまだ公開されていません。</p></div>';
+}
+$('me').innerHTML = '<option value="">選ばない</option>' + (D.staff || []).map(n => `<option${n === S.me ? ' selected' : ''}>${esc(n)}</option>`).join('');
+$('me').onchange = e => { S.me = e.target.value; try { localStorage.setItem('shift-me', S.me); } catch (x) { } render(); };
+$('wprev').onclick = () => { S.week = addD(S.week, -7); render(); };
+$('wnext').onclick = () => { S.week = addD(S.week, 7); render(); };
+$('wtoday').onclick = () => { S.week = monday(new Date()); render(); };
+const setMode = m => { S.mode = m; try { localStorage.setItem('shift-mode', m); } catch (e) { } render(); };
+$('mcards').onclick = () => setMode('cards'); $('mtable').onclick = () => setMode('table');
+if (D.updated) { const u = new Date(D.updated); $('upd').textContent = `最終更新：${u.getMonth() + 1}月${u.getDate()}日 ${pad(u.getHours())}:${pad(u.getMinutes())}`; }
+render();
+}
+
+</script>
+</body>
+</html>
